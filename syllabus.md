@@ -31,7 +31,7 @@ Here’s a no-nonsense, step-by-step roadmap to take you from **zero to expert i
 If you can **write 50–100 lines of clean, error-free TS code with type annotations** and use interfaces/types without Googling — you're ready for the next level.
 
 ---
-
+l
 ## ⚙️ STAGE 2: INTERMEDIATE — "Structuring Real Codebases"
 
 ### 🔑 Core Concepts
